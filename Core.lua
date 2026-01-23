@@ -1,3 +1,7 @@
+print("CORE EXECUTOU 1")
+
+task.wait(1)
+print("CORE EXECUTOU 2")
 local _Players = game:GetService("Players")
 local _LP = _Players.LocalPlayer
 local _RS = game:GetService("RunService")
